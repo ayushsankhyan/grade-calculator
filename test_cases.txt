@@ -1,0 +1,70 @@
+TEST CASE 1
+Input:
+Priya
+95
+
+Expected Output:
+Grade A
+Excellent Work! Keep shining!
+
+--------------------------------
+
+TEST CASE 2
+Input:
+Rahul
+85
+
+Expected Output:
+Grade B
+Very Good! Keep it up!
+
+--------------------------------
+
+TEST CASE 3
+Input:
+Aman
+75
+
+Expected Output:
+Grade C
+Good Effort! Keep learning!
+
+--------------------------------
+
+TEST CASE 4
+Input:
+Neha
+65
+
+Expected Output:
+Grade D
+You can do better! Keep practicing!
+
+--------------------------------
+
+TEST CASE 5
+Input:
+Arjun
+45
+
+Expected Output:
+Grade F
+Never give up! Success comes with practice!
+
+--------------------------------
+
+TEST CASE 6
+Input:
+120
+
+Expected Output:
+Marks must be between 0 and 100
+
+--------------------------------
+
+TEST CASE 7
+Input:
+abc
+
+Expected Output:
+Please enter numeric values only
